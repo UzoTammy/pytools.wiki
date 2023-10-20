@@ -20,6 +20,7 @@
 * do project work
 * commit the work
 * User must be configured into the local config file
-* * git config --global user.email
-* * git config --global user.name
+* * `git config --global user.email`
+* * `git config --global user.name`
+
 
