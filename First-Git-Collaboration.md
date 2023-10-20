@@ -17,10 +17,12 @@
 ## A user working on the project
 * Clone the project
 * Create a feature branch
-* do project work
-* commit the work
+* Do project work
+* Commit the work
 * User must be configured into the local config file
 * * `git config --global user.email`
 * * `git config --global user.name`
-
+* Push project to Hub 
+* Create a pull request on the project page (username/project) from your profile
+* The owner and others can review and either merge or close
 
