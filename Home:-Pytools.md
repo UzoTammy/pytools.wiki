@@ -4,6 +4,5 @@ This project will develop a custom Python package fit for internal Python projec
 
 We will structure the package into modules, which will be grouped and can grow into an independent package installable through pip.
 
+### Brainstorming section:
 
-
-  
